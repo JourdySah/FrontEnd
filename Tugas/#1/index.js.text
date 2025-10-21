@@ -1,0 +1,21 @@
+function bmi(beratBadan, tinggiBadan){
+    return beratBadan / (tinggiBadan*tinggiBadan)
+}
+let bmi = bmi(40, 1.77)
+let kategori1 =  BMI >= 25 ? "kelebihan berat badan" : "berat badan anda normal"
+console.log(Kategori1)
+
+
+
+
+// 1. IIFE
+
+let output = (function (beratBadan, tinggiBadan) {
+    return beratBadan / (tinggiBadan*tinggiBadan);
+        
+    
+})(40, 1.77);
+
+console.log(kategori1)
+
+//2. Callback Function
